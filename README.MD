@@ -19,7 +19,7 @@ Turn YouTube videos and playlists into study material. Paste a video or playlist
 
 ## Architecture
 
-![YouTube Study Helper architecture](diagrams/youtube-helper.architecture.visual-check.2048x1320.light.png)
+![YouTube Study Helper architecture](diagrams/youtube-helper.architecture.visual-check.2048x1320.dark.png)
 
 An interactive version of the same diagram is checked in at [`diagrams/youtube-helper.architecture.html`](diagrams/youtube-helper.architecture.html), with the source graph in [`diagrams/youtube-helper.architecture.json`](diagrams/youtube-helper.architecture.json). Note: those static exports still label the old Streamlit entrypoint; the flow below reflects the current FastAPI + React implementation.
 
