@@ -7,6 +7,8 @@
 
 Turn YouTube videos and playlists into study material. Paste a video or playlist URL to generate chapter-wise notes, flashcards, and quizzes, then ask questions over the full transcript set with retrieval-augmented generation (RAG).
 
+**[Try it live → yt-helper.shubhsareen.com](https://yt-helper.shubhsareen.com)**
+
 ## Features
 
 - **Video and playlist ingestion** — process a single lecture or expand a full playlist into per-video transcripts.
@@ -21,7 +23,7 @@ Turn YouTube videos and playlists into study material. Paste a video or playlist
 
 ![YouTube Study Helper architecture](diagrams/youtube-helper.architecture.visual-check.2048x1320.dark.png)
 
-An interactive version of the same diagram is checked in at [`diagrams/youtube-helper.architecture.html`](diagrams/youtube-helper.architecture.html), with the source graph in [`diagrams/youtube-helper.architecture.json`](diagrams/youtube-helper.architecture.json). Note: those static exports still label the old Streamlit entrypoint; the flow below reflects the current FastAPI + React implementation.
+An interactive version of the same diagram is checked in at [`diagrams/youtube-helper.architecture.html`](diagrams/youtube-helper.architecture.html), with the source graph in [`diagrams/youtube-helper.architecture.json`](diagrams/youtube-helper.architecture.json). The Mermaid flow below reflects the current FastAPI + React implementation.
 
 ```mermaid
 flowchart LR
